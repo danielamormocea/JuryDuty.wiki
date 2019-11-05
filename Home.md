@@ -8,7 +8,7 @@ This software product is a client-server application meant to simulate a cooking
 
 To be able to run this software, you will need:
    * python 3
-   * pip
+   * pip3
    * flask 
      `pip3 install flask`
    * all the affiliated flask packages
