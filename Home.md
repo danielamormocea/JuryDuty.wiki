@@ -42,4 +42,4 @@ In our second meeting, we've discussed the following:
 * we evaluated our progress from last meeting
 * our tasks were distributed more efficiently, everybody doing what they are better at
 * we've got bugs! We were trying to figure out different solutions to our problems and we chose the best one
-* 'someone' messed up the git repository. We had to figure out how to restore it
+* 'someone' messed up the git repository. Another 'someone' had to figure out how to restore it
