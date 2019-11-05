@@ -19,7 +19,7 @@ For database initialization, run the following in python3:
 * `db.create_all(app=create_app())`
 
 Start the application using `flask run --host 0.0.0.0` in your terminal.
-There you will find the home screen where you can see the contestants, you can log in into your account (only if you are an organizer or member of the jury).
+There you will find the home screen where you can see the contestants, you can log in into your account (either as a spectator or as an organizer or member of the jury).
 
 To stop the server, simply press `ctrl+c` in terminal and the page will become unavailable.
 
