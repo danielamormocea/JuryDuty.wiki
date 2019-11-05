@@ -20,4 +20,14 @@ There you will find the home screen where you can see the contestants, you can l
 
 To stop the server, simply press `ctrl+c` in terminal and the page will become unavailable.
 
-![](https://we.tl/t-onGQiAi8Yz)
+### System Diagram
+
+![](https://github.com/danielamormocea/JuryDuty/blob/master/Untitled%20Diagram.png)
+
+
+### Data Models
+
+**auth** - modules for authentification (sign-up and log-in) and permissions
+**forms** - class for permissions' validation
+**models** - class entities
+**routes** - dynamic implementation
