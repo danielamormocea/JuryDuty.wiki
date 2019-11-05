@@ -36,7 +36,7 @@ To stop the server, simply press `ctrl+c` in terminal and the page will become u
 * **routes** - dynamic implementation
 
 ### Meeting Minutes
-In our first meeting (09.10.2019), we've discussed the following:
+In our first meeting (09.10.2019), we discussed the following:
 
 Participants: all
 
@@ -45,11 +45,11 @@ Participants: all
 * we will start with a template and everybody will do their part
 * we set deadlines for different tasks
 
-In our second meeting (24.10.2019), we've discussed the following:
+In our second meeting (24.10.2019), we discussed the following:
 
 Participants: all
 
 * we evaluated our progress from last meeting
 * our tasks were distributed more efficiently, everybody doing what they are better at
-* we've got bugs! We were trying to figure out different solutions to our problems and we chose the best one
+* we've got bugs! We tried to figure out different solutions to our problems and we chose the best ones
 * 'someone' messed up the git repository. Another 'someone' had to figure out how to restore it
