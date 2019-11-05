@@ -12,6 +12,12 @@ To be able to run this software, you will need:
    * flask 
      `pip3 install flask`
    * all the affiliated flask packages
+
+For database initialization, run the following in python3:
+* `from app import db`
+* `from app import create_app`
+* `db.create_all(app=create_app())`
+
 Start the application using `flask run --host 0.0.0.0` in your terminal.
 There you will find the home screen where you can see the contestants, you can log in into your account (only if you are an organizer or member of the jury).
 
@@ -30,14 +36,18 @@ To stop the server, simply press `ctrl+c` in terminal and the page will become u
 * **routes** - dynamic implementation
 
 ### Meeting Minutes
-In our first meeting, we've discussed the following:
+In our first meeting (09.10.2019), we've discussed the following:
+
+Participants: all
 
 * technologies we will be using
 * everyone got specific tasks to do in first place
 * we will start with a template and everybody will do their part
 * we set deadlines for different tasks
 
-In our second meeting, we've discussed the following:
+In our second meeting (24.10.2019), we've discussed the following:
+
+Participants: all
 
 * we evaluated our progress from last meeting
 * our tasks were distributed more efficiently, everybody doing what they are better at
