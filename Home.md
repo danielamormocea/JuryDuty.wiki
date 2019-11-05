@@ -2,18 +2,18 @@ Welcome to the JuryDuty wiki!
 
 ### Short Introduction
 
-This software product is meant to simulate a cooking contest. There is a number of initial contestants and the jury have to vote their favourite meal based on different criteria. The winner is the last contestant remained in competition.
+This software product is a client-server application meant to simulate a cooking contest. There is a number of initial contestants and the jury have to vote their favourite meal based on different criteria. The winner is the last contestant remained in competition.
 
 ### Getting Started
 
 To be able to run this software, you will need:
-   * python 2.7+
+   * python 3
    * pip
    * flask 
-     `pip install flask`
-   * flask-login `pip install flask-login`
-   * flask-sqlalchemy `pip install flask-sqlalchemy`
-   * flask-migrate `pip install flask-migrate`
+     `pip3 install flask`
+   * flask-login `pip3 install flask-login`
+   * flask-sqlalchemy `pip3 install flask-sqlalchemy`
+   * flask-migrate `pip3 install flask-migrate`
 
 Start the application using `flask run` in your terminal and then go to http://localhost:5000.
 There you will find the home screen where you can see the contestants, you can log in into your account (only if you are an organizer or member of the jury).
@@ -27,7 +27,21 @@ To stop the server, simply press `ctrl+c` in terminal and the page will become u
 
 ### Data Models
 
-**auth** - modules for authentification (sign-up and log-in) and permissions
-**forms** - class for permissions' validation
-**models** - class entities
-**routes** - dynamic implementation
+* **auth** - modules for authentification (sign-up and log-in) and permissions
+* **forms** - class for permissions' validation
+* **models** - class entities
+* **routes** - dynamic implementation
+
+### Meeting Minutes
+In our first meeting, we've discussed the following:
+
+* technologies we will be using
+* everyone got specific tasks to do in first place
+* we will start with a template and everybody will do their part
+* we set deadlines for different tasks
+
+In our second meeting, we've discussed the following:
+
+* we evaluated our progress from last meeting
+* our tasks were distributed more efficiently, everybody doing what they are better at
+*   
