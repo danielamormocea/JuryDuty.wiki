@@ -11,11 +11,8 @@ To be able to run this software, you will need:
    * pip
    * flask 
      `pip3 install flask`
-   * flask-login `pip3 install flask-login`
-   * flask-sqlalchemy `pip3 install flask-sqlalchemy`
-   * flask-migrate `pip3 install flask-migrate`
-
-Start the application using `flask run` in your terminal and then go to http://localhost:5000.
+   * all the affiliated flask packages
+Start the application using `flask run --host 0.0.0.0` in your terminal.
 There you will find the home screen where you can see the contestants, you can log in into your account (only if you are an organizer or member of the jury).
 
 To stop the server, simply press `ctrl+c` in terminal and the page will become unavailable.
@@ -44,4 +41,5 @@ In our second meeting, we've discussed the following:
 
 * we evaluated our progress from last meeting
 * our tasks were distributed more efficiently, everybody doing what they are better at
-*   
+* we've got bugs! We were trying to figure out different solutions to our problems and we chose the best one
+* 'someone' messed up the git repository. We had to figure out how to restore it
